@@ -7,9 +7,6 @@
   <code>Ingeniería en Informática @ Duoc UC</code> &nbsp;•&nbsp; <code>Full-Stack & Mobile Dev</code> &nbsp;•&nbsp; <code>Santiago, CL</code>
 </p>
 
-<p align="center">
-  <i>"Zero shortcuts. Just heavy code and heavy weights."</i>
-</p>
 
 <br />
 
