@@ -50,7 +50,7 @@
 
 <p align="left">
   <a href="mailto:lopezamaro77@gmail.com">
-    <img src="https://img.shields.io/badge/Email-tu.correo@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-lopezamaro77@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
