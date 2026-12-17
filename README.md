@@ -1,19 +1,18 @@
-<p align="center">
-  <img src="./toji.gif" alt="Banner" width="100%" />
+<img align="right" src="./toji.png" alt="Toji Fushiguro" width="210" />
+
+<h1>Amaro López</h1>
+<p>
+  <code>Ingeniería en Informática @ Duoc UC</code><br />
+  <code>Full-Stack & Mobile Dev</code> • <code>Santiago, CL</code>
 </p>
 
-<h1 align="center">Amaro López</h1>
-<p align="center">
-  <code>Ingeniería en Informática @ Duoc UC</code> &nbsp;•&nbsp; <code>Full-Stack & Mobile Dev</code> &nbsp;•&nbsp; <code>Santiago, CL</code>
-</p>
-
-
-<br />
 
 ### Sobre mí
 - 🎓 Cursando **Ingeniería en Informática** en Duoc UC (Sede Antonio Varas), próximo a especializarme en **Inteligencia Artificial**.
 - ⚙️ Construyendo sistemas reales: microservicios en **Spring Boot**, apps nativas en **Android** y pipelines entre bases de datos SQL/NoSQL.
 - 🖥️ Hardware, entrenamiento de fuerza, anime y optimización en general.
+
+<br clear="right" />
 
 ---
 
@@ -50,7 +49,7 @@
 ### Contacto
 
 <p align="left">
-  <a href="mailto:tu.correo@gmail.com">
+  <a href="mailto:lopezamaro77@gmail.com">
     <img src="https://img.shields.io/badge/Email-tu.correo@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
